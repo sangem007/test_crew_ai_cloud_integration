@@ -11,7 +11,6 @@ my_crew/
 ├── pyproject.toml            # dependencies and entry points
 ├── uv.lock                   # pinned dependency versions (commit this)
 ├── .env.example              # template for local configuration
-├── knowledge/                # sample knowledge file (not used by the crew yet)
 ├── src/my_crew/
 │   ├── main.py               # entry point: run()
 │   ├── crew.py               # MyCrew: agent, task and crew definitions
