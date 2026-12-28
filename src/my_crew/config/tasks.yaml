@@ -1,0 +1,6 @@
+answer_topic_task:
+  description: >
+    Provide a clear, helpful explanation and key takeaways about {topic}.
+  expected_output: >
+    A concise 3-to-5 bullet summary answering the topic directly.
+  agent: research_assistant
